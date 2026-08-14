@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PhishGuard | Scam & Fraud Awareness</title>
+
+    <!-- Connecting CSS using href -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header>
+      <nav class="navbar">
+        <div class="logo"><span>🛡️</span> PhishGuard</div>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#threats">Threats</a></li>
+          <li><a href="#warning">Warning Signs</a></li>
+          <li><a href="#checker">Risk Checker</a></li>
+        </ul>
+
+        <a href="#checker" class="nav-button">Check Now</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="tag">🚨 Stay Alert • Stay Safe</div>
+
+        <h1>
+          Think Before You
+          <span>Click.</span>
+        </h1>
+
+        <p>
+          Learn how to identify phishing, scams and online fraud before they put
+          your money, identity or personal information at risk.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#threats" class="primary-btn"> Learn About Threats → </a>
+
+          <a href="#checker" class="secondary-btn"> Check a Message </a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="shield">🛡️</div>
+
+        <h3>Your Digital Safety Matters</h3>
+
+        <p>
+          One careful decision can protect your identity, money and personal
+          information.
+        </p>
+
+        <div class="security-status">
+          <span></span> Awareness Level: <b>HIGH</b>
+        </div>
+      </div>
+    </section>
+
+    <!-- Threats Section -->
+    <section class="section" id="threats">
+      <div class="section-heading">
+        <p class="small-title">KNOW THE THREATS</p>
+
+        <h2>
+          Don't let scammers
+          <span>catch you off guard.</span>
+        </h2>
+
+        <p>
+          Understanding common online threats is your first line of defence.
+        </p>
+      </div>
+
+      <div class="threat-container">
+        <div class="threat-card">
+          <div class="icon red">🎣</div>
+
+          <h3>Phishing</h3>
+
+          <p>
+            Fake emails, websites or messages designed to steal your passwords
+            and personal information.
+          </p>
+
+          <span class="danger">HIGH RISK</span>
+        </div>
+
+        <div class="threat-card">
+          <div class="icon orange">💸</div>
+
+          <h3>Online Scams</h3>
+
+          <p>
+            Fake offers, lottery messages, job scams and investment tricks
+            designed to take your money.
+          </p>
+
+          <span class="danger medium">MEDIUM RISK</span>
+        </div>
+
+        <div class="threat-card">
+          <div class="icon purple">🕵️</div>
+
+          <h3>Identity Fraud</h3>
+
+          <p>
+            Criminals may misuse your personal information to impersonate you or
+            access your accounts.
+          </p>
+
+          <span class="danger">HIGH RISK</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warning Signs -->
+    <section class="warning-section" id="warning">
+      <div class="warning-content">
+        <p class="small-title">SPOT THE RED FLAGS</p>
+
+        <h2>
+          5 signs that a message
+          <span>might be a scam.</span>
+        </h2>
+
+        <div class="warning-list">
+          <div class="warning-item">
+            <div>01</div>
+            <p>Someone asks for your password, PIN or OTP.</p>
+          </div>
+
+          <div class="warning-item">
+            <div>02</div>
+            <p>The message creates panic or demands immediate action.</p>
+          </div>
+
+          <div class="warning-item">
+            <div>03</div>
+            <p>You receive an offer that seems too good to be true.</p>
+          </div>
+
+          <div class="warning-item">
+            <div>04</div>
+            <p>A suspicious link asks you to log into an account.</p>
+          </div>
+
+          <div class="warning-item">
+            <div>05</div>
+            <p>Someone asks you to send money or gift cards unexpectedly.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="warning-box">
+        <div class="warning-symbol">⚠️</div>
+
+        <h3>Remember</h3>
+
+        <p>
+          Banks and legitimate companies will generally never ask you to reveal
+          your OTP, PIN or password.
+        </p>
+
+        <div class="rule">
+          <span>STOP</span>
+          <span>THINK</span>
+          <span>VERIFY</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Risk Checker -->
+    <section class="checker-section" id="checker">
+      <div class="section-heading">
+        <p class="small-title">INTERACTIVE TOOL</p>
+
+        <h2>
+          Is this message
+          <span>safe?</span>
+        </h2>
+
+        <p>Answer a few questions and check the possible risk level.</p>
+      </div>
+
+      <div class="checker">
+        <div class="question">
+          <h3>Does the message ask for your OTP, PIN or password?</h3>
+
+          <div class="options">
+            <button onclick="answerQuestion('yes')">Yes</button>
+
+            <button onclick="answerQuestion('no')">No</button>
+          </div>
+        </div>
+
+        <div class="question">
+          <h3>Does it ask you to click a suspicious link?</h3>
+
+          <div class="options">
+            <button onclick="answerQuestion('yes')">Yes</button>
+
+            <button onclick="answerQuestion('no')">No</button>
+          </div>
+        </div>
+
+        <div class="question">
+          <h3>Does it create urgency or threaten you?</h3>
+
+          <div class="options">
+            <button onclick="answerQuestion('yes')">Yes</button>
+
+            <button onclick="answerQuestion('no')">No</button>
+          </div>
+        </div>
+
+        <button class="check-button" onclick="checkRisk()">
+          🔍 Check Risk Level
+        </button>
+
+        <div id="result" class="result">Answer the questions above.</div>
+      </div>
+    </section>
+
+    <!-- Safety Tips -->
+    <section class="tips-section">
+      <div class="section-heading">
+        <p class="small-title">STAY PROTECTED</p>
+
+        <h2>
+          Simple habits.
+          <span>Better security.</span>
+        </h2>
+      </div>
+
+      <div class="tips">
+        <div>
+          🔐
+          <h3>Protect Passwords</h3>
+          <p>Use strong and unique passwords.</p>
+        </div>
+
+        <div>
+          🔗
+          <h3>Check Links</h3>
+          <p>Verify links before clicking them.</p>
+        </div>
+
+        <div>
+          📱
+          <h3>Enable 2FA</h3>
+          <p>Add another layer of account security.</p>
+        </div>
+
+        <div>
+          🚫
+          <h3>Never Share OTP</h3>
+          <p>Keep OTPs and PINs private.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-logo">🛡️ PhishGuard</div>
+
+      <p>Phishing, Scam & Fraud Detection Awareness Program</p>
+
+      <p class="copyright">© 2026 PhishGuard • College Awareness Project</p>
+    </footer>
+
+    <!-- Connecting JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
